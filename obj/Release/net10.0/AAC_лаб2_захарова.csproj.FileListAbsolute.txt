@@ -1,0 +1,15 @@
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\bin\Release\net10.0\AAC_лаб2_захарова.exe
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\bin\Release\net10.0\AAC_лаб2_захарова.deps.json
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\bin\Release\net10.0\AAC_лаб2_захарова.runtimeconfig.json
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\bin\Release\net10.0\AAC_лаб2_захарова.dll
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\bin\Release\net10.0\AAC_лаб2_захарова.pdb
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\AAC_лаб2_захарова.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\AAC_лаб2_захарова.AssemblyInfoInputs.cache
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\AAC_лаб2_захарова.AssemblyInfo.cs
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\AAC_лаб2_захарова.csproj.CoreCompileInputs.cache
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\AAC_лаб2_захарова.sourcelink.json
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\AAC_лаб2_захарова.dll
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\refint\AAC_лаб2_захарова.dll
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\AAC_лаб2_захарова.pdb
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\AAC_лаб2_захарова.genruntimeconfig.cache
+C:\Users\79033\Desktop\study\аас\AAC_лаб2_захарова\obj\Release\net10.0\ref\AAC_лаб2_захарова.dll

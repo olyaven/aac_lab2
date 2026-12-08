@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AAC_лаб2_захарова")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+51ca754eac6d3a046bec6cede39b1192faa26e8a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6522597fb9fb39bd53469ab9030ba07f5ec47839")]
 [assembly: System.Reflection.AssemblyProductAttribute("AAC_лаб2_захарова")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AAC_лаб2_захарова")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
